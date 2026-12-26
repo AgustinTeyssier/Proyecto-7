@@ -26,7 +26,9 @@ def load_and_clean(path):
 
     return df
 
-df = load_and_clean('/home/miguel/Proyecto-7/vehicles_us.csv')
+# df = load_and_clean('/home/miguel/Proyecto-7/vehicles_us.csv')
+df = load_and_clean('vehicles_us.csv')
+
 
 st.header('Vista de primeros datos')
 st.write(df.head(20))
